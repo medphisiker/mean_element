@@ -1,6 +1,22 @@
 from main import read_input, sort_3_numbers
 
 def test():
+    """
+    Запускает серию тестов для функции sort_3_numbers.
+
+    Временная сложность O(1).
+    Пространственная сложность O(1).
+
+    Поскольку количество тестов фиксировано.
+
+    Parameters
+    ----------
+    Нет параметров.
+
+    Returns
+    -------
+    None
+    """
     # Пример 1 Числа уже упорядочены
     input_str = "1 2 3"
     right_answer = 2
@@ -26,6 +42,21 @@ def test():
     make_test(input_str, right_answer)
 
 def make_test(input_str, right_answer):
+    """
+    Выполняет тест для заданной входной строки и правильного ответа.
+
+    Parameters
+    ----------
+    input_str : str
+        Строка с тремя числами, разделенными пробелами.
+    right_answer : int
+        Ожидаемый средний элемент после сортировки.
+
+    Returns
+    -------
+    None
+        Выводит результаты и проверяет утверждение.
+    """
     print()
     print(input_str)
     print(right_answer)
